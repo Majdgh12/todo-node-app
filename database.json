@@ -1,0 +1,18 @@
+[
+  {
+    "text": "push to repo",
+    "done": true
+  },
+  {
+    "text": "do homework",
+    "done": false
+  },
+  {
+    "text": "call mom",
+    "done": false
+  },
+  {
+    "text": "test auto save",
+    "done": false
+  }
+]
